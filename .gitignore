@@ -36,6 +36,16 @@ yarn-error.log*
 # vercel
 .vercel
 
+# contact form submissions
+/contact-submissions
+
+# research artifacts
+*.xml
+ee_*.html
+claude-501/
+ExmanProcessMutex
+docker-desktop-privileged*
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
