@@ -28,8 +28,8 @@ export default function HomePage() {
       {/* Section 1: Hero */}
       <HeroSection
         variant="home"
-        headline="Your business runs on decisions. We make sure they're the right ones."
-        subtext="Business analysis consulting for organisations that can't afford to build the wrong thing."
+        headline="Business analysis for the agent era. Strategy, rigour, and human-agent clarity."
+        subtext="We help enterprises design the workflows, requirements, and operating models where humans and AI agents deliver real value together."
         primaryCTA={{ label: "Schedule a Discovery Call", href: "/contact" }}
         secondaryCTA={{ label: "See Our Work", href: "/work" }}
       />

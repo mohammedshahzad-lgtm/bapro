@@ -51,7 +51,7 @@ export default function Header() {
               Services
             </Link>
             {dropdownOpen && (
-              <div className="absolute top-full left-0 mt-2 w-72 bg-[var(--color-bg-primary)] border border-[var(--color-border)] rounded-lg shadow-lg p-4 opacity-100 transition-opacity duration-200">
+              <div className="absolute top-full left-0 mt-2 w-80 bg-[var(--color-bg-primary)] border border-[var(--color-border)] rounded-lg shadow-lg p-4 opacity-100 transition-opacity duration-200">
                 {services.map((s) => (
                   <Link
                     key={s.slug}
