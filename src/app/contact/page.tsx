@@ -22,7 +22,7 @@ export default function ContactPage() {
           name: "Contact BA Pro",
           description: "Get in touch with BA Pro.",
           telephone: "+44 xxx xxx xxxx",
-          email: "hello@bapro.com",
+          email: "hello@baproconsulting.com",
           address: {
             "@type": "PostalAddress",
             addressLocality: "London",

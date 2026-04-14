@@ -21,7 +21,7 @@ export default function HomePage() {
           "@context": "https://schema.org",
           "@type": "WebSite",
           name: "BA Pro",
-          url: "https://bapro.com",
+          url: "https://www.baproconsulting.com",
         }}
       />
 

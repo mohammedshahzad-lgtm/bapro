@@ -81,8 +81,8 @@ export default function TermsPage() {
             </h2>
             <p>
               For questions about these Terms, please contact us at{" "}
-              <a href="mailto:hello@bapro.com" className="text-[var(--color-accent)] hover:underline">
-                hello@bapro.com
+              <a href="mailto:hello@baproconsulting.com" className="text-[var(--color-accent)] hover:underline">
+                hello@baproconsulting.com
               </a>.
             </p>
           </div>

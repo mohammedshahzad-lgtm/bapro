@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { services, caseStudies, insightPosts } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://bapro.com";
+  const baseUrl = "https://www.baproconsulting.com";
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: "weekly", priority: 1.0 },

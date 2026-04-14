@@ -71,8 +71,8 @@ export default function PrivacyPage() {
               Under applicable data protection laws (including GDPR), you have the right to
               access, rectify, or delete your personal data. To exercise these rights,
               please contact us at{" "}
-              <a href="mailto:hello@bapro.com" className="text-[var(--color-accent)] hover:underline">
-                hello@bapro.com
+              <a href="mailto:hello@baproconsulting.com" className="text-[var(--color-accent)] hover:underline">
+                hello@baproconsulting.com
               </a>.
             </p>
           </div>
@@ -83,8 +83,8 @@ export default function PrivacyPage() {
             </h2>
             <p>
               If you have questions about this Privacy Policy, please contact us at{" "}
-              <a href="mailto:hello@bapro.com" className="text-[var(--color-accent)] hover:underline">
-                hello@bapro.com
+              <a href="mailto:hello@baproconsulting.com" className="text-[var(--color-accent)] hover:underline">
+                hello@baproconsulting.com
               </a>.
             </p>
           </div>

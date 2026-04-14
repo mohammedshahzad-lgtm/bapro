@@ -78,10 +78,10 @@ export default function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="mailto:hello@bapro.com"
+                  href="mailto:hello@baproconsulting.com"
                   className="text-[15px] text-[rgba(255,255,255,0.7)] hover:text-white transition-colors duration-200"
                 >
-                  hello@bapro.com
+                  hello@baproconsulting.com
                 </a>
               </li>
               <li>

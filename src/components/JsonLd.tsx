@@ -16,11 +16,11 @@ export function organizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "BA Pro",
-    url: "https://bapro.com",
-    logo: "https://bapro.com/logo.png",
+    url: "https://www.baproconsulting.com",
+    logo: "https://www.baproconsulting.com/logo.png",
     contactPoint: {
       "@type": "ContactPoint",
-      email: "hello@bapro.com",
+      email: "hello@baproconsulting.com",
       contactType: "sales",
     },
     sameAs: ["https://linkedin.com/company/bapro"],
@@ -38,7 +38,7 @@ export function serviceSchema(name: string, description: string) {
     provider: {
       "@type": "Organization",
       name: "BA Pro",
-      url: "https://bapro.com",
+      url: "https://www.baproconsulting.com",
     },
     areaServed: "United Kingdom",
   };
@@ -61,7 +61,7 @@ export function blogPostingSchema(
     publisher: {
       "@type": "Organization",
       name: "BA Pro",
-      logo: { "@type": "ImageObject", url: "https://bapro.com/logo.svg" },
+      logo: { "@type": "ImageObject", url: "https://www.baproconsulting.com/logo.svg" },
     },
     description,
   };

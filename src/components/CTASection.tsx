@@ -35,10 +35,10 @@ export default function CTASection({
             <span className="text-base text-[var(--color-text-muted)]">
               or email{" "}
               <a
-                href="mailto:hello@bapro.com"
+                href="mailto:hello@baproconsulting.com"
                 className="text-[var(--color-accent)] underline"
               >
-                hello@bapro.com
+                hello@baproconsulting.com
               </a>
             </span>
           )}

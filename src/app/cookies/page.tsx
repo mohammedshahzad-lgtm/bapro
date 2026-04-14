@@ -72,8 +72,8 @@ export default function CookiesPage() {
             </h2>
             <p>
               If you have questions about our use of cookies, please contact us at{" "}
-              <a href="mailto:hello@bapro.com" className="text-[var(--color-accent)] hover:underline">
-                hello@bapro.com
+              <a href="mailto:hello@baproconsulting.com" className="text-[var(--color-accent)] hover:underline">
+                hello@baproconsulting.com
               </a>.
             </p>
           </div>

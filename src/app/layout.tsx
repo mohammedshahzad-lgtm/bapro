@@ -25,11 +25,11 @@ export const metadata: Metadata = {
   },
   description:
     "Business analysis consulting for organisations that can't afford to build the wrong thing. Requirements engineering, process optimisation, stakeholder alignment, and digital transformation advisory.",
-  metadataBase: new URL("https://bapro.com"),
+  metadataBase: new URL("https://www.baproconsulting.com"),
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://bapro.com",
+    url: "https://www.baproconsulting.com",
     siteName: "BA Pro",
     title: "BA Pro | Business Analysis Consulting",
     description:
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "Business analysis consulting for organisations that can't afford to build the wrong thing.",
   },
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://bapro.com" },
+  alternates: { canonical: "https://www.baproconsulting.com" },
 };
 
 export default function RootLayout({

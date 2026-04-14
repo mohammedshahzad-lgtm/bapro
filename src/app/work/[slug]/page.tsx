@@ -46,7 +46,7 @@ export default async function CaseStudyDetailPage({ params }: { params: Promise<
           publisher: {
             "@type": "Organization",
             name: "BA Pro",
-            logo: { "@type": "ImageObject", url: "https://bapro.com/logo.svg" },
+            logo: { "@type": "ImageObject", url: "https://www.baproconsulting.com/logo.svg" },
           },
         }}
       />

@@ -10,7 +10,7 @@ export default function ContactPageContent() {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitError("");
     const errs = validateContactForm(form);
@@ -59,8 +59,8 @@ export default function ContactPageContent() {
 
               <div className="space-y-5 text-[15px] text-[var(--color-text-muted)] hero-fade-up" style={{ animationDelay: "600ms" }}>
                 <div>
-                  <a href="mailto:hello@bapro.com" className="hover:text-[var(--color-accent)] transition-colors">
-                    hello@bapro.com
+                  <a href="mailto:hello@baproconsulting.com" className="hover:text-[var(--color-accent)] transition-colors">
+                    hello@baproconsulting.com
                   </a>
                 </div>
                 <div>+44 xxx xxx xxxx</div>
